@@ -45,7 +45,7 @@ pub fn parse(input: &str) -> Result<BTreeMap<String, String>, ParseError> {
             continue;
         }
         let pos = line
-            .find(|c| c == '=' || c == ':')
+            .find(['=', ':'])
             .ok_or_else(|| ParseError::MissingSeparator(format!("line {}", lineno + 1)))?;
         let key = line[..pos].trim();
         if key.is_empty() {
@@ -106,15 +106,11 @@ mod tests {
 
 /// Backwards-compatible component handle (kept for existing callers/tests).
 #[derive(Debug, Default)]
-pub struct Component {
-    name: &'static str,
-}
+pub struct Component;
 
 impl Component {
     /// Create the component handle.
     pub fn new() -> Self {
-        Self {
-            name: "SigmaOS Component",
-        }
+        Self
     }
 }
