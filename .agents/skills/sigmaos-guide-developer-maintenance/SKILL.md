@@ -1,6 +1,6 @@
 ---
 name: sigmaos-guide-developer-maintenance
-description: Maintain SigmaOS-guide-developer (system): Developer guide
+description: "Maintain SigmaOS-guide-developer (system): Developer guide"
 ---
 
 # SigmaOS-guide-developer Maintenance & Parity Skill
