@@ -5,5 +5,9 @@ description = "Developer guide"
 contracts = ['developer-guide', 'abi-spec-parser', 'syscall-reference']
 upstream_inspirations = ['https://github.com/linuxmint/doc-developer-guide']
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
