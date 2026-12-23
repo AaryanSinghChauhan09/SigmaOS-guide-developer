@@ -1,7 +1,7 @@
 # SigmaOS-guide-developer
 
 - **Description:** Developer guide
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~172 non-empty LOC
 - **Tests:** `tests/` present
 - **Depends on:** `SigmaOS-system`
