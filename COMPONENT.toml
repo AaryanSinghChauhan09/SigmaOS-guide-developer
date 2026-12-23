@@ -2,6 +2,7 @@
 name = "SigmaOS-guide-developer"
 tier = 4
 description = "Developer guide"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['developer-guide', 'abi-spec-parser', 'syscall-reference']
 upstream_inspirations = ['https://github.com/linuxmint/doc-developer-guide']
@@ -12,3 +13,4 @@ depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Implemented"
+test_evidence = "component-ci workflow runs fmt/clippy/build/test"
